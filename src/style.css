@@ -1,0 +1,20 @@
+.box{
+    height: 200px;
+    width:200px;
+    border: 2px solid black;
+    
+
+}
+.boxes{
+    display: flex;
+    flex-wrap: wrap;
+    width: 700px;
+    gap: 20px;  
+    
+}
+.clicked{
+    background-color: green;
+}
+.disabled{
+    pointer-events: none;
+}
